@@ -1,5 +1,5 @@
 answer = input("Pick a number ")
-number = float (answer)
+number = float(answer)
 
 print(number * 2)
 
