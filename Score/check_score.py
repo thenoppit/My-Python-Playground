@@ -5,4 +5,4 @@ if score >=50:
 elif score >=30:
     print("You passed but need more practice.")
 else:
-    print("You failed. Please try again.")
+    print("You failed. Please try again. or dont.")
