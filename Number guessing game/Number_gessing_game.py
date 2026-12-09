@@ -19,7 +19,7 @@ while guess != secret:
         secret = random.randint(1, 100)
         last_changed = attempts
         print("\nThe secret number has changed! Keep guessing!")         # the random value of the secret number changes every 5 attempts with a 20% chance.
-    if attempts >= 100 and random.random() < 0.5:  
+    if attempts >= 10 and random.random() < 0.5:  
         secret = random.randint(1, 100)                                  # generates a new random number between 1 and 100 and assigns it to the variable secret (the secret number has changed!)
     if guess < secret:
         print("\nToo low, try again!")                                   # secret number is greater than the guess, prints too low, try again!
